@@ -11,7 +11,7 @@ import Foundation
 // AirDrop) and convert each file into the same on-disk layout as a bundled book.
 
 extension Notification.Name {
-    static let bookImported = Notification.Name("NativeReader.bookImported")
+    static let bookImported = Notification.Name("Margin.bookImported")
 }
 
 enum ImportedStore {

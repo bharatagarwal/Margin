@@ -3,7 +3,7 @@ import UIKit
 import FoundationModels
 import os
 
-private let aiLogger = Logger(subsystem: "ink.viberead.NativeReader", category: "PassageAI")
+private let aiLogger = Logger(subsystem: "ink.viberead.Margin", category: "PassageAI")
 
 /// Logs to os_log and (so `simctl launch --console-pty` sees it) stderr via NSLog.
 private enum aiLog {

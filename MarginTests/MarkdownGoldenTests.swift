@@ -1,5 +1,5 @@
 import XCTest
-@testable import NativeReader
+@testable import Margin
 
 /// Parses a few real chapters from the bundled content and checks basic
 /// invariants. Files are read from the source tree (relative to this file),
@@ -10,9 +10,9 @@ final class MarkdownGoldenTests: XCTestCase {
     private static var booksRoot: URL? {
         let fm = FileManager.default
         let source = URL(fileURLWithPath: #filePath)
-            .deletingLastPathComponent()          // NativeReaderTests/
-            .deletingLastPathComponent()          // NativeReader project dir
-            .appendingPathComponent("NativeReader/ReaderContent/books", isDirectory: true)
+            .deletingLastPathComponent()          // MarginTests/
+            .deletingLastPathComponent()          // Margin project dir
+            .appendingPathComponent("Margin/ReaderContent/books", isDirectory: true)
         if fm.fileExists(atPath: source.path) { return source }
         return Bundle.main.url(forResource: "ReaderContent", withExtension: nil)?
             .appendingPathComponent("books", isDirectory: true)

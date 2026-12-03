@@ -13,13 +13,13 @@
 			containerPortal = 010000000000000000000900 /* Project object */;
 			proxyType = 1;
 			remoteGlobalIDString = 010000000000000000000601;
-			remoteInfo = NativeReader;
+			remoteInfo = Margin;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXFileReference section */
-		010000000000000000000301 /* NativeReader.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NativeReader.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		040000000000000000000301 /* NativeReaderTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NativeReaderTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		010000000000000000000301 /* Margin.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Margin.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		040000000000000000000301 /* MarginTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = MarginTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -43,8 +43,8 @@
 		010000000000000000000501 = {
 			isa = PBXGroup;
 			children = (
-				010000000000000000000502 /* NativeReader */,
-				040000000000000000000501 /* NativeReaderTests */,
+				010000000000000000000502 /* Margin */,
+				040000000000000000000501 /* MarginTests */,
 				010000000000000000000503 /* Products */,
 			);
 			sourceTree = "<group>";
@@ -52,8 +52,8 @@
 		010000000000000000000503 /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				010000000000000000000301 /* NativeReader.app */,
-				040000000000000000000301 /* NativeReaderTests.xctest */,
+				010000000000000000000301 /* Margin.app */,
+				040000000000000000000301 /* MarginTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -61,45 +61,45 @@
 /* End PBXGroup section */
 
 /* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		050000000000000000000001 /* Exceptions for "NativeReader" folder in "NativeReader" target */ = {
+		050000000000000000000001 /* Exceptions for "Margin" folder in "Margin" target */ = {
 			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
 			membershipExceptions = (
 				Info.plist,
-				NativeReader.entitlements,
+				Margin.entitlements,
 			);
-			target = 010000000000000000000601 /* NativeReader */;
+			target = 010000000000000000000601 /* Margin */;
 		};
 /* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
-		010000000000000000000502 /* NativeReader */ = {
+		010000000000000000000502 /* Margin */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
-				050000000000000000000001 /* Exceptions for "NativeReader" folder in "NativeReader" target */,
+				050000000000000000000001 /* Exceptions for "Margin" folder in "Margin" target */,
 			);
 			explicitFileTypes = {
 			};
 			explicitFolders = (
 				ReaderContent,
 			);
-			path = NativeReader;
+			path = Margin;
 			sourceTree = "<group>";
 		};
-		040000000000000000000501 /* NativeReaderTests */ = {
+		040000000000000000000501 /* MarginTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			explicitFileTypes = {
 			};
 			explicitFolders = (
 			);
-			path = NativeReaderTests;
+			path = MarginTests;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXNativeTarget section */
-		010000000000000000000601 /* NativeReader */ = {
+		010000000000000000000601 /* Margin */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 010000000000000000000901 /* Build configuration list for PBXNativeTarget "NativeReader" */;
+			buildConfigurationList = 010000000000000000000901 /* Build configuration list for PBXNativeTarget "Margin" */;
 			buildPhases = (
 				010000000000000000000701 /* Sources */,
 				010000000000000000000401 /* Frameworks */,
@@ -110,16 +110,16 @@
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				010000000000000000000502 /* NativeReader */,
+				010000000000000000000502 /* Margin */,
 			);
-			name = NativeReader;
-			productName = NativeReader;
-			productReference = 010000000000000000000301 /* NativeReader.app */;
+			name = Margin;
+			productName = Margin;
+			productReference = 010000000000000000000301 /* Margin.app */;
 			productType = "com.apple.product-type.application";
 		};
-		040000000000000000000601 /* NativeReaderTests */ = {
+		040000000000000000000601 /* MarginTests */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 040000000000000000000901 /* Build configuration list for PBXNativeTarget "NativeReaderTests" */;
+			buildConfigurationList = 040000000000000000000901 /* Build configuration list for PBXNativeTarget "MarginTests" */;
 			buildPhases = (
 				040000000000000000000701 /* Sources */,
 				040000000000000000000401 /* Frameworks */,
@@ -131,11 +131,11 @@
 				040000000000000000000C01 /* PBXTargetDependency */,
 			);
 			fileSystemSynchronizedGroups = (
-				040000000000000000000501 /* NativeReaderTests */,
+				040000000000000000000501 /* MarginTests */,
 			);
-			name = NativeReaderTests;
-			productName = NativeReaderTests;
-			productReference = 040000000000000000000301 /* NativeReaderTests.xctest */;
+			name = MarginTests;
+			productName = MarginTests;
+			productReference = 040000000000000000000301 /* MarginTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
 /* End PBXNativeTarget section */
@@ -157,7 +157,7 @@
 					};
 				};
 			};
-			buildConfigurationList = 010000000000000000000902 /* Build configuration list for PBXProject "NativeReader" */;
+			buildConfigurationList = 010000000000000000000902 /* Build configuration list for PBXProject "Margin" */;
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
 			knownRegions = (
@@ -170,8 +170,8 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				010000000000000000000601 /* NativeReader */,
-				040000000000000000000601 /* NativeReaderTests */,
+				010000000000000000000601 /* Margin */,
+				040000000000000000000601 /* MarginTests */,
 			);
 		};
 /* End PBXProject section */
@@ -213,7 +213,7 @@
 /* Begin PBXTargetDependency section */
 		040000000000000000000C01 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
-			target = 010000000000000000000601 /* NativeReader */;
+			target = 010000000000000000000601 /* Margin */;
 			targetProxy = 040000000000000000000C02 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
@@ -336,21 +336,21 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = NativeReader/NativeReader.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Margin/Margin.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_ASSET_PATHS = "";
 				DEVELOPMENT_TEAM = DFZT2DHU88;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = NativeReader/Info.plist;
+				INFOPLIST_FILE = Margin/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.1;
-				PRODUCT_BUNDLE_IDENTIFIER = ink.viberead.NativeReader;
+				PRODUCT_BUNDLE_IDENTIFIER = ink.viberead.Margin;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -366,21 +366,21 @@
 			buildSettings = {
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				CODE_SIGN_ENTITLEMENTS = NativeReader/NativeReader.entitlements;
+				CODE_SIGN_ENTITLEMENTS = Margin/Margin.entitlements;
 				CODE_SIGN_IDENTITY = "Apple Development";
 				CODE_SIGN_STYLE = Automatic;
 				CURRENT_PROJECT_VERSION = 2;
 				DEVELOPMENT_ASSET_PATHS = "";
 				DEVELOPMENT_TEAM = DFZT2DHU88;
 				GENERATE_INFOPLIST_FILE = NO;
-				INFOPLIST_FILE = NativeReader/Info.plist;
+				INFOPLIST_FILE = Margin/Info.plist;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
 				MARKETING_VERSION = 1.1;
-				PRODUCT_BUNDLE_IDENTIFIER = ink.viberead.NativeReader;
+				PRODUCT_BUNDLE_IDENTIFIER = ink.viberead.Margin;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
 				SUPPORTS_MACCATALYST = NO;
@@ -401,7 +401,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.1;
-				PRODUCT_BUNDLE_IDENTIFIER = ink.viberead.NativeReader.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = ink.viberead.Margin.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -410,7 +410,7 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NativeReader.app/NativeReader";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Margin.app/Margin";
 			};
 			name = Debug;
 		};
@@ -424,7 +424,7 @@
 				GENERATE_INFOPLIST_FILE = YES;
 				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
 				MARKETING_VERSION = 1.1;
-				PRODUCT_BUNDLE_IDENTIFIER = ink.viberead.NativeReader.tests;
+				PRODUCT_BUNDLE_IDENTIFIER = ink.viberead.Margin.tests;
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				SDKROOT = iphoneos;
 				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
@@ -433,14 +433,14 @@
 				SWIFT_EMIT_LOC_STRINGS = NO;
 				SWIFT_VERSION = 5.0;
 				TARGETED_DEVICE_FAMILY = "1,2";
-				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/NativeReader.app/NativeReader";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/Margin.app/Margin";
 			};
 			name = Release;
 		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		010000000000000000000901 /* Build configuration list for PBXNativeTarget "NativeReader" */ = {
+		010000000000000000000901 /* Build configuration list for PBXNativeTarget "Margin" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				010000000000000000000B01 /* Debug */,
@@ -449,7 +449,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		010000000000000000000902 /* Build configuration list for PBXProject "NativeReader" */ = {
+		010000000000000000000902 /* Build configuration list for PBXProject "Margin" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				010000000000000000000A01 /* Debug */,
@@ -458,7 +458,7 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Debug;
 		};
-		040000000000000000000901 /* Build configuration list for PBXNativeTarget "NativeReaderTests" */ = {
+		040000000000000000000901 /* Build configuration list for PBXNativeTarget "MarginTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
 				040000000000000000000B01 /* Debug */,

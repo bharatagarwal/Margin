@@ -1,6 +1,6 @@
 import CoreGraphics
 import XCTest
-@testable import NativeReader
+@testable import Margin
 
 final class PaginationTests: XCTestCase {
     typealias Block = Paginator.BlockInfo

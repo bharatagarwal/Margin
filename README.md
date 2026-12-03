@@ -1,15 +1,17 @@
-# NativeReader
+# Margin
 
-Personal native SwiftUI iOS reader for the books in this repository. Fully offline: all content is bundled in the app.
+Reading for the margins of the day: the few minutes between other things.
+
+Margin is a native SwiftUI iOS reader for the books in its parent repository. It works fully offline, with all content bundled in the app.
 
 ## Refresh Content
 
 ```bash
-python3 scripts/export-native-reader.py          # from the repo root
-python3 -m json.tool NativeReader/NativeReader/ReaderContent/library.json >/dev/null
+python3 scripts/export-margin.py          # from the repo root
+python3 -m json.tool Margin/Margin/ReaderContent/library.json >/dev/null
 ```
 
-The exporter writes `NativeReader/NativeReader/ReaderContent` (bundled as a folder reference). It exports every book in `materials.json` plus the extra books listed in `EXTRA_BOOKS` inside the script (HPMOR arcs, Anthropic research, antirez, Simon Willison), as long as `books/<id>/chapters/manifest.json` exists. Source epubs/PDFs and OCR output are not copied; SVG diagrams are rasterised to PNG.
+The exporter writes `Margin/Margin/ReaderContent` (bundled as a folder reference). It exports every book in `materials.json` plus the extra books listed in `EXTRA_BOOKS` inside the script (HPMOR arcs, Anthropic research, antirez, Simon Willison), as long as `books/<id>/chapters/manifest.json` exists. Source epubs/PDFs and OCR output are not copied; SVG diagrams are rasterised to PNG.
 
 `library.json` and each `book.json` also carry `description`, `totalWords`, and per-chapter `wordCount` (latest version), which the app may use for reading-time estimates.
 
@@ -18,15 +20,15 @@ Known upstream gaps (not exporter bugs): `philosophy-of-software-design` has mis
 ## Build For Simulator
 
 ```bash
-xcodebuild -project NativeReader/NativeReader.xcodeproj -scheme NativeReader \
+xcodebuild -project Margin/Margin.xcodeproj -scheme Margin \
   -sdk iphonesimulator -configuration Debug build CODE_SIGNING_ALLOWED=NO
 ```
 
 ## Install On Your iPhone (paid Apple Developer account)
 
-1. Open `NativeReader/NativeReader.xcodeproj` in Xcode and select the NativeReader target.
-2. Signing & Capabilities: tick "Automatically manage signing" and pick your Team. (`DEVELOPMENT_TEAM` is intentionally empty in the project.) The bundle id is `ink.viberead.NativeReader`; change it if it is taken.
-3. The iCloud capability (key-value storage) is already configured through `NativeReader/NativeReader.entitlements` (`com.apple.developer.ubiquity-kvstore-identifier`). Xcode will register the entitlement for your team on first signing. Reading progress and highlights sync between your devices via `NSUbiquitousKeyValueStore`; you must be signed into iCloud on the device.
+1. Open `Margin/Margin.xcodeproj` in Xcode and select the Margin target.
+2. Signing & Capabilities: tick "Automatically manage signing" and pick your Team. (`DEVELOPMENT_TEAM` is intentionally empty in the project.) The bundle id is `ink.viberead.Margin`; change it if it is taken.
+3. The iCloud capability (key-value storage) is already configured through `Margin/Margin.entitlements` (`com.apple.developer.ubiquity-kvstore-identifier`). Xcode will register the entitlement for your team on first signing. Reading progress and highlights sync between your devices via `NSUbiquitousKeyValueStore`; you must be signed into iCloud on the device.
 4. Select your iPhone as the run destination and press Run. Enable Developer Mode on the phone if prompted (Settings > Privacy & Security).
 
 Paid-account builds last a year rather than 7 days.
@@ -34,10 +36,10 @@ Paid-account builds last a year rather than 7 days.
 ### Archive / TestFlight (optional)
 
 ```bash
-xcodebuild -project NativeReader/NativeReader.xcodeproj -scheme NativeReader \
+xcodebuild -project Margin/Margin.xcodeproj -scheme Margin \
   -configuration Release -destination 'generic/platform=iOS' \
-  -archivePath build/NativeReader.xcarchive DEVELOPMENT_TEAM=<TEAMID> archive
-xcodebuild -exportArchive -archivePath build/NativeReader.xcarchive \
+  -archivePath build/Margin.xcarchive DEVELOPMENT_TEAM=<TEAMID> archive
+xcodebuild -exportArchive -archivePath build/Margin.xcarchive \
   -exportPath build/export -exportOptionsPlist ExportOptions.plist
 ```
 
@@ -45,9 +47,9 @@ xcodebuild -exportArchive -archivePath build/NativeReader.xcarchive \
 
 ## App Metadata
 
-- Display name: Reader. Version 1.1 (build 2); edit `MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` in the project.
+- Display name: Margin. Version 1.1 (build 2); edit `MARKETING_VERSION` / `CURRENT_PROJECT_VERSION` in the project.
 - iPhone is portrait-only by design; iPad supports all orientations.
-- Icon: open book with an amber bookmark on deep ink, with dark and tinted variants (regenerate with `python3 scripts/make-native-icon.py <outdir>` and copy into `Assets.xcassets/AppIcon.appiconset`).
+- Icon: a lamp-lit sheet of vellum with paper grain, a curled corner, and an amber mark in a wide margin. It has light, dark and tinted variants. Regenerate it from the parent repo with `python3 scripts/make-margin-icon.py Margin/Margin/Assets.xcassets/AppIcon.appiconset`.
 - Accent colour: `#2563eb` light, roughly `#e3a65c` dark. Launch screen uses the `LaunchBackground` colour (`#fafafa` / `#1a1a1a`).
 
 ## iPhone 13 mini Layout

@@ -1,5 +1,5 @@
 import XCTest
-@testable import NativeReader
+@testable import Margin
 
 final class ReadingProgressTests: XCTestCase {
     private static func progress(_ rng: inout SplitMix64, distinctTime: inout Int) -> BookProgress {

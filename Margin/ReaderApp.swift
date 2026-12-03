@@ -1,7 +1,7 @@
 import SwiftUI
 
 @main
-struct NativeReaderApp: App {
+struct MarginApp: App {
     init() { TextHighlightStore.startSync() }
 
     var body: some Scene {

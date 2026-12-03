@@ -1,5 +1,5 @@
 import XCTest
-@testable import NativeReader
+@testable import Margin
 
 final class InlineTextTests: XCTestCase {
     private func plain(_ markdown: String, _ labels: Set<String> = []) -> String {

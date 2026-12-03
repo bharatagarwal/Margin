@@ -1,5 +1,5 @@
 import XCTest
-@testable import NativeReader
+@testable import Margin
 
 final class ProgressMathTests: XCTestCase {
     private static func randomWords(_ rng: inout SplitMix64, maxCount: Int = 30) -> [Int] {

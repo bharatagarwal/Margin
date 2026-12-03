@@ -1,5 +1,5 @@
 import XCTest
-@testable import NativeReader
+@testable import Margin
 
 // Tests for the importer's parsers: ZipArchive, EPUBPath, XHTMLConverter, the
 // Markdown/plain-text splitters, EPUBConverter and BookConverter end to end.

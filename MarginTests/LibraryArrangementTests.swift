@@ -1,5 +1,5 @@
 import XCTest
-@testable import NativeReader
+@testable import Margin
 
 final class LibraryArrangementTests: XCTestCase {
     private static let words = ["alpha", "Beta", "gamma", "Delta", "echo", "Foxtrot", "golf", "Hotel", "india"]

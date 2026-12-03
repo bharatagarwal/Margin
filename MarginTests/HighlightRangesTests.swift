@@ -1,5 +1,5 @@
 import XCTest
-@testable import NativeReader
+@testable import Margin
 
 final class HighlightRangesTests: XCTestCase {
     private struct Slot: Hashable { let block: Int; let part: Int }

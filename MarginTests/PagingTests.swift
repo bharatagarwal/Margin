@@ -1,5 +1,5 @@
 import XCTest
-@testable import NativeReader
+@testable import Margin
 
 final class PagingTests: XCTestCase {
     /// A cursor as ReaderView builds it: page normalized for its count and step.
