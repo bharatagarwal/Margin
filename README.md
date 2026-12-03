@@ -4,7 +4,17 @@ Reading for the margins of the day: the few minutes between other things.
 
 Margin is a native SwiftUI iOS reader for the books in its parent repository. It works fully offline, with all content bundled in the app.
 
-## Refresh Content
+## Adding Books
+
+Books come from the parent repo; the app has no import. To add one, run `/ingest-book <name>` there, which ends by pushing to the phone. To push by hand:
+
+```bash
+make margin          # from the repo root: export, build, install on the paired iPhone, open
+```
+
+`scripts/push-margin.py` picks the first paired iPhone. Pass `--device <udid-or-name>` (or set `MARGIN_DEVICE`) to choose another, or `--no-export` to skip the export.
+
+## Refresh Content Only
 
 ```bash
 python3 scripts/export-margin.py          # from the repo root

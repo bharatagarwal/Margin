@@ -323,9 +323,9 @@ final class ReaderModel: ObservableObject {
         return result
     }
 
-    /// A permutation of `loaded`: books in `saved` keep their saved order;
-    /// new imported ("imp-") books go first, other new books are shuffled in
-    /// at the end. With nothing saved, the whole library is shuffled.
+    /// A permutation of `loaded`: books in `saved` keep their saved order and
+    /// newly added books go first, so a book just pushed from the repo is easy
+    /// to find. With nothing saved, the whole library is shuffled.
     nonisolated static func reconcileOrder(
         saved: [String],
         loaded: [BookSummary],
@@ -335,9 +335,7 @@ final class ReaderModel: ObservableObject {
         var booksByID = Dictionary(loaded.map { ($0.id, $0) }, uniquingKeysWith: { first, _ in first })
         let ordered = saved.compactMap { booksByID.removeValue(forKey: $0) }
         let fresh = loaded.filter { booksByID[$0.id] != nil }
-        let imported = fresh.filter { $0.id.hasPrefix("imp-") }
-        let others = fresh.filter { !$0.id.hasPrefix("imp-") }
-        return imported + ordered + shuffle(others)
+        return shuffle(fresh) + ordered
     }
 }
 

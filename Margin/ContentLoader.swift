@@ -11,24 +11,16 @@ enum ContentLoader {
     }
 
     static func loadLibrary() throws -> LibraryManifest {
-        let bundled = try decode(LibraryManifest.self, relativePath: "library.json")
-        let bundledIDs = Set(bundled.books.map(\.id))
-        let imported = ImportedStore.summaries().filter { !bundledIDs.contains($0.id) }
-        return LibraryManifest(generatedAt: bundled.generatedAt, books: bundled.books + imported)
+        try decode(LibraryManifest.self, relativePath: "library.json")
     }
 
     static func loadBook(_ book: BookSummary) throws -> BookManifest {
-        if book.path.hasPrefix("imported:") {
-            let url = ImportedStore.bookDir(String(book.path.dropFirst("imported:".count))).appendingPathComponent("book.json")
-            return try JSONDecoder().decode(BookManifest.self, from: Data(contentsOf: url))
-        }
-        return try decode(BookManifest.self, relativePath: book.path)
+        try decode(BookManifest.self, relativePath: book.path)
     }
 
-    /// Directory holding a book's files: ImportedBooks/<id> for imported books, else the bundle.
+    /// Directory holding a book's files inside the bundled ReaderContent.
     static func bookDirectory(_ bookID: String) throws -> URL {
-        if bookID.hasPrefix("imp-"), ImportedStore.exists(bookID) { return ImportedStore.bookDir(bookID) }
-        return try contentRoot.appendingPathComponent("books/\(bookID)")
+        try contentRoot.appendingPathComponent("books/\(bookID)")
     }
 
     static func loadMarkdown(bookID: String, chapter: ChapterManifest, versionIndex: Int) throws -> String {

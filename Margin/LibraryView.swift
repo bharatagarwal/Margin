@@ -391,7 +391,6 @@ struct LibraryView: View {
 
     @ViewBuilder
     private func headerButtonItems(glass: Bool) -> some View {
-        ImportBookButton(theme: theme)
         headerButton("magnifyingglass", label: "Filter", active: showsFilter, glass: glass) {
             withAnimation(.easeInOut(duration: 0.2)) {
                 showsFilter.toggle()
@@ -486,13 +485,6 @@ struct LibraryView: View {
     @ViewBuilder
     private func menu(for book: BookSummary) -> some View {
         Button { open(book, from: .list(book.id)) } label: { Label(started(book) ? "Continue" : "Start reading", systemImage: "book") }
-        if DocumentImporter.shared.isImported(book.id) {
-            Button(role: .destructive) {
-                DocumentImporter.shared.remove(bookID: book.id)
-                withAnimation(.easeInOut(duration: 0.25)) { store.reset(bookID: book.id) }
-                Task { await model.loadLibrary() }
-            } label: { Label("Remove from Library", systemImage: "trash") }
-        }
         if started(book) {
             Button(role: .destructive) {
                 withAnimation(.easeInOut(duration: 0.25)) { store.reset(bookID: book.id) }

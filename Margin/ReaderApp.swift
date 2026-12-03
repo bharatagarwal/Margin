@@ -142,18 +142,8 @@ struct RootView: View {
             await debugAutoOpen()
             #endif
         }
-        .onOpenURL { url in
-            DocumentImporter.shared.handle(url)
-        }
         .onChange(of: scenePhase) { _, phase in
             if phase != .active { ReadingProgressStore.shared.flush() }
-        }
-        .onReceive(NotificationCenter.default.publisher(for: .bookImported)) { note in
-            guard let id = note.userInfo?["bookID"] as? String, model.activeBook?.id != id else { return }
-            Task {
-                await model.loadLibrary()
-                if let book = model.books.first(where: { $0.id == id }) { model.activeBook = book }
-            }
         }
         .onChange(of: model.activeBook?.id) { _, newValue in
             lastBookID = newValue ?? ""
